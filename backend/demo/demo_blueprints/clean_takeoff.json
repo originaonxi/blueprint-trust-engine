@@ -1,0 +1,212 @@
+{
+  "page_width": 800,
+  "page_height": 600,
+  "metadata": {
+    "project": "Oakwood Commercial Park",
+    "sheet": "L-01",
+    "description": "Clean high-quality landscaping takeoff"
+  },
+  "text_blocks": [
+    {
+      "text": "Scale: 1\" = 20'",
+      "x": 10,
+      "y": 10
+    },
+    {
+      "text": "Project: Oakwood Commercial Park",
+      "x": 10,
+      "y": 25
+    },
+    {
+      "text": "Sheet L-01 Landscaping Plan",
+      "x": 10,
+      "y": 40
+    }
+  ],
+  "polygons": [
+    {
+      "id": "lawn_01",
+      "label": "lawn",
+      "points": [
+        [
+          50,
+          50
+        ],
+        [
+          250,
+          50
+        ],
+        [
+          250,
+          200
+        ],
+        [
+          50,
+          200
+        ]
+      ],
+      "area": 30000
+    },
+    {
+      "id": "lawn_02",
+      "label": "lawn",
+      "points": [
+        [
+          260,
+          50
+        ],
+        [
+          440,
+          50
+        ],
+        [
+          440,
+          200
+        ],
+        [
+          260,
+          200
+        ]
+      ],
+      "area": 27000
+    },
+    {
+      "id": "parking_01",
+      "label": "parking_lot",
+      "points": [
+        [
+          50,
+          210
+        ],
+        [
+          440,
+          210
+        ],
+        [
+          440,
+          290
+        ],
+        [
+          50,
+          290
+        ]
+      ],
+      "area": 31200
+    },
+    {
+      "id": "bed_01",
+      "label": "planting_bed",
+      "points": [
+        [
+          50,
+          300
+        ],
+        [
+          170,
+          300
+        ],
+        [
+          170,
+          400
+        ],
+        [
+          50,
+          400
+        ]
+      ],
+      "area": 12000
+    },
+    {
+      "id": "bed_02",
+      "label": "planting_bed",
+      "points": [
+        [
+          180,
+          300
+        ],
+        [
+          300,
+          300
+        ],
+        [
+          300,
+          400
+        ],
+        [
+          180,
+          400
+        ]
+      ],
+      "area": 12000
+    },
+    {
+      "id": "bed_03",
+      "label": "planting_bed",
+      "points": [
+        [
+          310,
+          300
+        ],
+        [
+          440,
+          300
+        ],
+        [
+          440,
+          400
+        ],
+        [
+          310,
+          400
+        ]
+      ],
+      "area": 13000
+    },
+    {
+      "id": "walk_01",
+      "label": "sidewalk",
+      "points": [
+        [
+          50,
+          410
+        ],
+        [
+          440,
+          410
+        ],
+        [
+          440,
+          450
+        ],
+        [
+          50,
+          450
+        ]
+      ],
+      "area": 15600
+    },
+    {
+      "id": "drive_01",
+      "label": "driveway",
+      "points": [
+        [
+          150,
+          460
+        ],
+        [
+          340,
+          460
+        ],
+        [
+          340,
+          540
+        ],
+        [
+          150,
+          540
+        ]
+      ],
+      "area": 15200
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+backend/.env
+backend/uploads/
+backend/blueprint_trust.db
+frontend/node_modules/
+frontend/.next/

@@ -1,0 +1,230 @@
+{
+  "page_width": 800,
+  "page_height": 600,
+  "metadata": {
+    "project": "Riverside Office Complex",
+    "sheet": "L-02",
+    "description": "Medium quality takeoff with some issues"
+  },
+  "text_blocks": [
+    {
+      "text": "Scale: 1\" = 20'",
+      "x": 10,
+      "y": 10
+    },
+    {
+      "text": "Note: irrigation per spec sheet 3",
+      "x": 10,
+      "y": 25
+    }
+  ],
+  "polygons": [
+    {
+      "id": "asph_01",
+      "label": "asphalt",
+      "points": [
+        [
+          50,
+          50
+        ],
+        [
+          250,
+          50
+        ],
+        [
+          250,
+          200
+        ],
+        [
+          50,
+          200
+        ]
+      ],
+      "area": 30000
+    },
+    {
+      "id": "asph_02",
+      "label": "asphalt",
+      "points": [
+        [
+          220,
+          50
+        ],
+        [
+          400,
+          50
+        ],
+        [
+          400,
+          200
+        ],
+        [
+          220,
+          200
+        ]
+      ],
+      "area": 27000
+    },
+    {
+      "id": "parking_01",
+      "label": "parking_lot",
+      "points": [
+        [
+          50,
+          210
+        ],
+        [
+          440,
+          210
+        ],
+        [
+          440,
+          290
+        ],
+        [
+          50,
+          290
+        ]
+      ],
+      "area": 31200
+    },
+    {
+      "id": "hard_01",
+      "label": "hardscape",
+      "points": [
+        [
+          50,
+          300
+        ],
+        [
+          170,
+          400
+        ],
+        [
+          50,
+          400
+        ],
+        [
+          170,
+          300
+        ]
+      ],
+      "area": 6000
+    },
+    {
+      "id": "sliver_01",
+      "label": "concrete",
+      "points": [
+        [
+          170,
+          300
+        ],
+        [
+          172,
+          300
+        ],
+        [
+          172,
+          400
+        ],
+        [
+          170,
+          400
+        ]
+      ],
+      "area": 200
+    },
+    {
+      "id": "hard_02",
+      "label": "hardscape",
+      "points": [
+        [
+          180,
+          300
+        ],
+        [
+          300,
+          300
+        ],
+        [
+          300,
+          400
+        ],
+        [
+          180,
+          400
+        ]
+      ],
+      "area": 12000
+    },
+    {
+      "id": "irrig_01",
+      "label": "irrigation_zone",
+      "points": [
+        [
+          310,
+          300
+        ],
+        [
+          440,
+          300
+        ],
+        [
+          440,
+          400
+        ],
+        [
+          310,
+          400
+        ]
+      ],
+      "area": 13000
+    },
+    {
+      "id": "walk_01",
+      "label": "sidewalk",
+      "points": [
+        [
+          50,
+          410
+        ],
+        [
+          440,
+          410
+        ],
+        [
+          440,
+          450
+        ],
+        [
+          50,
+          450
+        ]
+      ],
+      "area": 15600
+    },
+    {
+      "id": "drive_01",
+      "label": "driveway",
+      "points": [
+        [
+          150,
+          455
+        ],
+        [
+          340,
+          455
+        ],
+        [
+          340,
+          535
+        ],
+        [
+          150,
+          535
+        ]
+      ],
+      "area": 15200
+    }
+  ]
+}
